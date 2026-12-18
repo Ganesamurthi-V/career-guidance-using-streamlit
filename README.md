@@ -9,4 +9,4 @@ This code contains a streamlit app for career guidance with resume builder
 
 # contact
   Gmail :ganesamurthiv@gmail.com
-  if you have any queries, plz pull a request 
+  if you have any queries, plz pull a request .
